@@ -35,7 +35,7 @@ Device: Steam Deck over `ssh steamdeck` (AMD GPU, `/dev/dri`, gamescope X server
 
 ## The `*-guest` repos (41 on 2026-11-25; the first count was 38)
 
-`docs/guests.tsv` lists every `*-guest` repo in V-Sekai-fire with its kind: `elf-cmake` (CMakeLists.txt or build.sh at the root), `sgd-only` (`.sgd` plus `project.godot`, no ELF build; a Godot host runs these directly), `other` (a build shape not yet read: look in `guest/`, `src/`, `tools/`). None has a `flake.nix`. `interactor-mujoco-sandbox-demo-guest` has its own node on `dev/mujoco-raw-cnode`; read it, do not edit it. Done: none. Pilot: `interactor-voice-guest`. Per repo: read AGENTS.md, add `flake.nix` taking this repo as an input and `riscv64-sysroot` and `contract-guest-runtime` as `flake = false` inputs, commit `flake.lock`, run the pre-commit hooks, open a PR over REST.
+`docs/guests.tsv` lists every `*-guest` repo in V-Sekai-fire with its kind: `elf-cmake` (CMakeLists.txt or build.sh at the root), `sgd-only` (`.sgd` plus `project.godot`, no ELF build; a Godot host runs these directly), `other` (a build shape not yet read: look in `guest/`, `src/`, `tools/`). None has a `flake.nix`. `interactor-mujoco-sandbox-demo-guest` has its own node on `dev/mujoco-raw-cnode`; read it, do not edit it. Done: none. Pilot: `interactor-voice-guest`. Per repo: read AGENTS.md, add `flake.nix` taking this repo as an input and `riscv64-sysroot` and `contract-runtime-guest` as `flake = false` inputs, commit `flake.lock`, run the pre-commit hooks, open a PR over REST.
 
 ## Deck run, as measured 2026-11-25
 

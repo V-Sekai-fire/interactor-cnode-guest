@@ -1,5 +1,5 @@
 contract-ggml-rd-guest	other
-contract-guest-common-guest	other
+contract-common-guest	other
 contract-tris-to-quads-guest	other
 interactor-anny-fit-guest	other
 interactor-anny-follow-guest	sgd-only

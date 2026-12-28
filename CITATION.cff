@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "interactor-guest-cnode"
+title: "interactor-cnode-guest"
 abstract: "An Erlang C node that runs a godot-sandbox guest ELF inside libgodot and shows it on a GPU console window."
 type: software
 authors:
@@ -9,4 +9,4 @@ authors:
 license:
   - Apache-2.0
   - MIT
-repository-code: "https://github.com/V-Sekai-fire/interactor-guest-cnode"
+repository-code: "https://github.com/V-Sekai-fire/interactor-cnode-guest"

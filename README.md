@@ -1,4 +1,4 @@
-# interactor-guest-cnode
+# interactor-cnode-guest
 
 An Erlang C node that runs a godot-sandbox guest ELF inside libgodot and shows it on a GPU console window.
 
